@@ -1,0 +1,103 @@
+/* SECTION */
+.brand-section {
+  width: 100%;
+  padding: 60px 0;
+  background: #ffffff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* TITLE */
+.brand-title {
+  color: #212324; /* sky blue */
+  font-size: 1.6rem;
+  margin: 20px 0 40px;
+  font-weight: 600;
+}
+
+/* DECORATION (STARS + LINES) */
+.brand-deco {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px 0 30px; /* 🔥 increased bottom gap */
+}
+
+.brand-deco .line {
+  width: 100px;
+  height: 2px;
+  background: #38bdf8; /* sky blue */
+}
+
+.brand-deco .stars {
+  color: #38bdf8; /* sky blue */
+  font-size: 16px;
+  letter-spacing: 5px;
+}
+
+/* MARQUEE */
+.brand-marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* TRACK */
+.brand-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scroll 35s linear infinite;
+}
+
+.brand-marquee:hover .brand-track {
+  animation-play-state: paused;
+}
+
+/* CARD */
+.brand-card {
+  width: 200px;
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+
+  flex-shrink: 0;
+}
+
+/* LOGO */
+.brand-card img {
+  width: 95%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ANIMATION */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .brand-card {
+    width: 180px;
+    height: 72px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-card {
+    width: 160px;
+    height: 64px;
+  }
+}
